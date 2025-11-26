@@ -337,7 +337,12 @@ impl<T: VoxelTrait> VoxOpsMesh<T> for VoxChunk<T> {
                         mesh::add_quad(mesh_data, [v3, v6, v7, v2], &mesh::VEC_BACK, material_id);
                     }
                     if has_back {
-                        mesh::add_quad(mesh_data, [v1, v4, v5, v0], &mesh::VEC_FORWARD, material_id);
+                        mesh::add_quad(
+                            mesh_data,
+                            [v1, v4, v5, v0],
+                            &mesh::VEC_FORWARD,
+                            material_id,
+                        );
                     }
                 }
             }

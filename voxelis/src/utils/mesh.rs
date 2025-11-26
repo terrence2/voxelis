@@ -948,7 +948,12 @@ fn generate_greedy_faces_for_slice(
             let v2 = CUBE_VERTS[v_ids[2]] * scale + offset + slice_data.global_offset;
             let v3 = CUBE_VERTS[v_ids[3]] * scale + offset + slice_data.global_offset;
 
-            add_quad(mesh_data, [v0, v1, v2, v3], &CUBE_NORMALS[normal_id], material_id);
+            add_quad(
+                mesh_data,
+                [v0, v1, v2, v3],
+                &CUBE_NORMALS[normal_id],
+                material_id,
+            );
 
             used[start_row] |= width_mask;
             available &= !width_mask;
